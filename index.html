@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интересные факты</title>
+    <link rel="stylesheet" href="img/style.css">
+</head>
+<body>
+    <div class="bg"></div>
+
+    <header>
+        <ul class="menu">
+            <li><button type="button" class="menu-btn active" data-category="all">Все</button></li>
+            <li><button type="button" class="menu-btn" data-category="history">История</button></li>
+            <li><button type="button" class="menu-btn" data-category="science">Наука</button></li>
+            <li><button type="button" class="menu-btn" data-category="space">Космос</button></li>
+            <li><button type="button" class="menu-btn" data-category="nature">Природа</button></li>
+            <li><button type="button" class="menu-btn" data-category="tech">Технологии</button></li>
+        </ul>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Интересные факты - простыми словами.</h1>
+            <h2>Удиви друзей своими знаниями!</h2>
+        </div>
+    </section>
+
+    <section class="glavnaya">
+        <input type="radio" name="slide" id="slide1" class="slide-radio" checked>
+        <input type="radio" name="slide" id="slide2" class="slide-radio">
+        <input type="radio" name="slide" id="slide3" class="slide-radio">
+
+        <div class="slider">
+            <div class="slider-track">
+
+                <div class="card-wrapper">
+                    <input type="checkbox" id="flip1" class="flip-check">
+                    <div class="card">
+                        <label for="flip1" class="card-face card-front">
+                            <h3 id="q1"></h3>
+                            <p>Нажми, чтобы перевернуть</p>
+                        </label>
+                        <label for="flip1" class="card-face card-back">
+                            <h3>Ответ</h3>
+                            <p id="a1"></p>
+                        </label>
+                    </div>
+                    <div class="card-nav">
+                        <label for="slide3" class="nav-arrow">←</label>
+                        <label for="slide2" class="nav-arrow">→</label>
+                    </div>
+                </div>
+
+                <div class="card-wrapper">
+                    <input type="checkbox" id="flip2" class="flip-check">
+                    <div class="card">
+                        <label for="flip2" class="card-face card-front">
+                            <h3 id="q2"></h3>
+                            <p>Нажми, чтобы перевернуть</p>
+                        </label>
+                        <label for="flip2" class="card-face card-back">
+                            <h3>Ответ</h3>
+                            <p id="a2"></p>
+                        </label>
+                    </div>
+                    <div class="card-nav">
+                        <label for="slide1" class="nav-arrow">←</label>
+                        <label for="slide3" class="nav-arrow">→</label>
+                    </div>
+                </div>
+
+                <div class="card-wrapper">
+                    <input type="checkbox" id="flip3" class="flip-check">
+                    <div class="card">
+                        <label for="flip3" class="card-face card-front">
+                            <h3 id="q3"></h3>
+                            <p>Нажми, чтобы перевернуть</p>
+                        </label>
+                        <label for="flip3" class="card-face card-back">
+                            <h3>Ответ</h3>
+                            <p id="a3"></p>
+                        </label>
+                    </div>
+                    <div class="card-nav">
+                        <label for="slide2" class="nav-arrow">←</label>
+                        <label for="slide1" class="nav-arrow">→</label>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="slider-dots">
+                <label for="slide1" class="dot"></label>
+                <label for="slide2" class="dot"></label>
+                <label for="slide3" class="dot"></label>
+            </div>
+        </div>
+    </section>
+
+    <script src="facts.js"></script>
+</body>
+</html>
